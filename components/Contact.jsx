@@ -149,7 +149,7 @@ const Contact = () => {
               </span>
             </h2>
             <p className="text-gray-400 font-rajdhani text-lg max-w-2xl mx-auto mb-6">
-              Have a project in mind or want to collaborate? Let's connect!
+              Have a project in mind or want to collaborate? Let&apos;s connect!
             </p>
             <div className="w-24 h-1 bg-gradient-to-r from-neon-purple to-neon-cyan mx-auto rounded-full" />
           </motion.div>
